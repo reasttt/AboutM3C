@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M3 Competition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <img src="BMW.svg.webp" alt="Logo" class="logo" />
+    <h1 class="title">M3 Competition</h1>
+  </header>
+
+  <main class="container">
+
+    <section class="media-section">
+      <img src="P90551010_highRes_the-new-bmw-m3-sedan_1_11zon.webp" alt="BMWM3" class="main-img" />
+    </section>
+
+    <section class="info-section">
+      <h2>Deskripsi</h2>
+      <p>BMW M3 Competition merupakan sedan sport performa tinggi dari lini BMW M yang memadukan karakter agresif di sirkuit dengan kenyamanan harian. Ditenagai mesin 6-silinder segaris twin-turbo yang responsif serta tampilan aerodinamis khas M, mobil ini menghadirkan sensasi berkendara yang presisi dan bertenaga.</p>
+    </section>
+
+    <section class="specs-section">
+      <h2>Spesifikasi</h2>
+     <ul>
+        <li>Mesin: 3.0L M TwinPower Turbo 6-Silinder Segaris</li>
+        <li>Tenaga Maksimal: 510 hp</li>
+        <li>Torsi Maksimal: 650 Nm</li>
+        <li>0–100 km/jam: 3,5 detik</li>
+    </ul>
+    </section>
+
+  </main>
+  <section class="exhaust-section">
+      <h2>Exhaust Sound</h2>
+
+      <button type="button" class="exhaust-btn" id="exhaustBtn" aria-label="Putar suara knalpot">
+        <img src="BMW.svg.webp" alt="Tombol Suara Knalpot" class="exhaust-btn-img" />
+        <span class="exhaust-btn-label" id="exhaustStatus"></span>
+      </button>
+
+      <audio id="exhaustAudio" src="vidssave.com 2021 G80 BMW M3 Competition Exhaust Sound 128KBPS.mp3"></audio>
+    </section>
+
+  <footer class="footer">
+    <p>M3 Competition</p>
+  </footer>
+  <script>
+        const btn = document.getElementById("exhaustBtn");
+        const audio = document.getElementById("exhaustAudio");
+
+        btn.onclick = () => {
+        if (audio.paused) {
+            audio.play();
+        } else {
+            audio.pause();
+            audio.currentTime = 0;
+        }
+    }
+  </script>
+
+</body>
+</html>
